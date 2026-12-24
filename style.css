@@ -29,7 +29,7 @@ p, h1, h2, h3, figure, dl, dd { margin: 0; }
 .header-inner { min-height: 5rem; }
 .brand { display: inline-flex; align-items: center; gap: .75rem; font-weight: 650; text-decoration: none; }
 .mark { display: block; flex: none; }
-nav { display: flex; align-items: center; gap: clamp(.9rem, 3vw, 2.6rem); }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: clamp(.9rem, 3vw, 2.6rem); }
 nav a { color: var(--muted); text-decoration: none; font-size: .94rem; }
 .hero { display: grid; grid-template-columns: .95fr 1.05fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; padding-block: clamp(3.25rem, 7vw, 6.75rem); }
 .intro-profile { display: flex; align-items: center; gap: 1.1rem; }
@@ -89,6 +89,13 @@ address { display: grid; gap: .85rem; align-self: center; font-style: normal; }
   h1 br { display: none; }
   h1 br::after { content: ' '; }
   .papers > li { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 38rem) {
+  .header-inner { flex-wrap: wrap; gap: .5rem; padding-block: .75rem; }
+  nav { width: 100%; gap: .5rem 1rem; }
+}
+@media (max-width: 23rem) {
+  nav { display: grid; grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 28rem) {
   .wrap { width: calc(100% - 2rem); }
